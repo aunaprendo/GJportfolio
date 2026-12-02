@@ -704,6 +704,12 @@ body.menu-open .carousel-arrow {
   line-height: 2.5;
 }
 
+@media (max-width: 576px) {
+  .resume-link {
+    font-size: calc(0.7rem + 0.1vw);
+  }
+}
+
 .resume-contact li a:hover {
   text-decoration: underline;
 }
