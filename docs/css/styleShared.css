@@ -199,6 +199,11 @@ a {
   font-weight: var(--weight-bold);
 }
 
+.gen-link-white-small {
+  text-decoration: none;
+  color: var(--text-color-alt);
+}
+
 .gen-link-cc {
   text-decoration: none;
   color: var(--accent-color-brown);
@@ -219,7 +224,8 @@ a {
 
 .gen-link:hover,
 .gen-link-cc:hover,
-.gen-link-white:hover {
+.gen-link-white:hover,
+.gen-link-white-small:hover {
   color: var(--text-color-main);
 }
 
