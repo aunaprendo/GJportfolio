@@ -65,43 +65,66 @@
                 </div>
 
                 <div
-                  class="grid p-0 mt-5 clearfix row justify-content-center row-cols-2 row-cols-md-3 row-cols-lg-4 row-cols-xl-6"
+                  class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 justify-content-center mt-5"
                   data-aos="fade-up"
                 >
-                  <div class="col mb-4">
-                    <div class="card">
+                  <div class="col">
+                    <div class="card cyber-card">
                       <img
-                        src="assets/ccProjectIcons/HTML.svg"
+                        src="assets/cybersecurityProjects/projectSOC.png"
                         class="card-img-top"
-                        alt="HTML Logo"
+                        alt="Wazuh SIEM dashboard from the SOC investigation"
                       />
-                      <div class="card-body m-1 p-1">
-                        <p class="card-title m-0 p-0">HTML</p>
-                        <a href="ccHTML.html" class="gen-link">Phase One</a>
+                      <div class="card-body">
+                        <p class="card-title">SOC Alert &amp; Endpoint Security Investigation</p>
+                        <p class="cyber-summary">
+                          I investigated a simulated SSH brute-force attack on a Linux server in my
+                          home SOC lab, which used Wazuh as the SIEM. The attacker guessed a weak
+                          password, got root through a misconfigured sudo rule in under 5 minutes,
+                          stole the password hashes and set up a cron job that kept a reverse shell
+                          open after a reboot. Wazuh caught the login, but no high-severity alert
+                          fired during the whole attack. I pieced together the full timeline from
+                          auditd, journald and a packet capture, then wrote up the detection gaps
+                          and how to harden the system.
+                        </p>
+                        <p class="cyber-keywords">
+                          Wazuh SIEM · auditd · journald · Wireshark / tshark · Incident Response ·
+                          Log Analysis · Threat Detection · MITRE ATT&amp;CK · Linux Privilege
+                          Escalation · Detection Gap Analysis
+                        </p>
+                        <a href="ccHTML.html" class="gen-link">View on GitHub</a>
                       </div>
                     </div>
                   </div>
 
-                  <div class="col mb-4">
-                    <div class="card">
+                  <div class="col">
+                    <div class="card cyber-card">
                       <img
-                        src="assets/ccProjectIcons/CSS.svg"
+                        src="assets/cybersecurityProjects/comingSoon.png"
                         class="card-img-top"
-                        alt="CSS Logo"
+                        alt="Coming soon"
                       />
-                      <div class="card-body m-1 p-1">
-                        <p class="card-title m-0 p-0">CSS</p>
-                        <a href="ccCSS.html" class="gen-link">Phase Two</a>
+                      <div class="card-body">
+                        <p class="card-title">Network Traffic Analysis</p>
+                        <p class="cyber-summary">Summary coming soon.</p>
+                        <p class="cyber-keywords">Keywords coming soon</p>
+                        <a href="ccCSS.html" class="gen-link">Coming Soon</a>
                       </div>
                     </div>
                   </div>
 
-                  <div class="col mb-4">
-                    <div class="card">
-                      <img src="assets/ccProjectIcons/JS.svg" class="card-img-top" alt="JS Logo" />
-                      <div class="card-body m-1 p-1">
-                        <p class="card-title m-0 p-0">JS</p>
-                        <a href="ccJS.html" class="gen-link">Phase Three</a>
+                  <div class="col">
+                    <div class="card cyber-card">
+                      <img
+                        src="assets/cybersecurityProjects/comingSoon.png"
+                        class="card-img-top"
+                        alt="Coming soon"
+                      />
+                      <div class="card-body">
+                        <p class="card-title">Python Security Automation</p>
+                        <p class="cyber-summary">Summary coming soon.</p>
+                        <p class="cyber-keywords">Keywords coming soon</p>
+                        <a href="ccJS.html" class="gen-link">Coming Soon</a>
                       </div>
                     </div>
                   </div>
