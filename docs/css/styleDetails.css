@@ -501,6 +501,65 @@ body.menu-open .carousel-btn {
 }
 
 /* ========================================
+   CYBERSECURITY PROJECTS: CARDS
+========================================= */
+.card.cyber-card {
+  height: 100%;
+  aspect-ratio: auto;
+  overflow: hidden;
+}
+
+.cyber-card .card-img-top {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.cyber-card .card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 0;
+  padding: 1.25rem;
+}
+
+.cyber-card .card-title {
+  display: block;
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.cyber-summary {
+  margin: 0;
+  text-align: center;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.cyber-keywords {
+  margin: 0;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: var(--weight-bold);
+  color: var(--accent-color-dteal);
+  line-height: 1.6;
+}
+
+.cyber-card .card-body a {
+  margin-top: auto;
+}
+
+@media (max-width: 576px) {
+  .cyber-card .card-body {
+    padding: 1rem;
+  }
+
+  .cyber-card .card-title {
+    font-size: 1.1rem;
+  }
+}
+
+/* ========================================
    LEARNING PAGE: CAROUSELS
 ========================================= */
 .carousel-wrapper {
@@ -1179,70 +1238,4 @@ fieldset {
 small,
 .small {
   font-size: 0.875em;
-}
-
-
-
-/* ========================================
-   CYBERSECURITY PROJECTS: CARDS
-   (paste at the bottom of styleDetails.css)
-========================================= */
-.card.cyber-card {
-  height: 100%;
-  /* undo the mobile 3/4 and 4/5 ratios on .card so text can grow */
-  aspect-ratio: auto;
-  overflow: hidden;
-}
-
-/* Rectangle images (4:3, matches your 2048x1536 files) */
-.cyber-card .card-img-top {
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-}
-
-.cyber-card .card-body {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-  margin-top: 0;
-  padding: 1.25rem;
-}
-
-/* Show the full title instead of cutting it at 2 lines */
-.cyber-card .card-title {
-  display: block;
-  margin: 0;
-  font-size: 1.3rem;
-}
-
-.cyber-summary {
-  margin: 0;
-  text-align: left;
-  font-size: 0.95rem;
-  line-height: 1.6;
-}
-
-.cyber-keywords {
-  margin: 0;
-  text-align: center;
-  font-size: 0.85rem;
-  font-weight: var(--weight-bold);
-  color: var(--accent-color-dteal);
-  line-height: 1.6;
-}
-
-/* Keeps the link lined up at the bottom of every card */
-.cyber-card .card-body a {
-  margin-top: auto;
-}
-
-@media (max-width: 576px) {
-  .cyber-card .card-body {
-    padding: 1rem;
-  }
-
-  .cyber-card .card-title {
-    font-size: 1.1rem;
-  }
 }

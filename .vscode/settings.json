@@ -6,6 +6,7 @@
     "accreditations",
     "Aprendo",
     "ateal",
+    "auditd",
     "Bluebeam",
     "Bootcamp",
     "ccircle",
@@ -35,14 +36,19 @@
     "lteal",
     "NCIDQ",
     "Néstor",
+    "Nmap",
     "Procore",
     "Rehide",
     "Revit",
     "Rober’s",
     "ROSPA",
     "Samuels",
+    "SIEM",
     "Squirreloneis",
-    "Submissionreceived"
+    "Submissionreceived",
+    "tshark",
+    "Wazuh",
+    "Wireshark"
   ],
 
   "[html]": {
